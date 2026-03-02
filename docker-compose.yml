@@ -1,0 +1,24 @@
+services:
+  ingestor:
+    build: ./ingestor
+    volumes:
+      - ./data:/data
+      - ./output:/output
+
+  summarizer:
+    build: ./summarizer
+    volumes:
+      - ./data:/data
+      - ./output:/output
+
+  prioritizer:
+    build: ./prioritizer
+    volumes:
+      - ./data:/data
+      - ./output:/output
+
+  formatter:
+    build: ./formatter
+    volumes:
+      - ./data:/data
+      - ./output:/output
